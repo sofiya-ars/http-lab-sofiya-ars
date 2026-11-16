@@ -1,0 +1,1883 @@
+# To display the perf.data header info, please use --header/--header-only options.
+#
+#
+# Total Lost Samples: 0
+#
+# Samples: 317  of event 'cpu-clock:pppH'
+# Event count (approx.): 3202020170
+#
+# Children      Self  Command  Shared Object                         Symbol                               
+# ........  ........  .......  ....................................  .....................................
+#
+    64.67%     0.00%  python3  [kernel.kallsyms]                     [k] asm_exc_page_fault
+            |
+            ---asm_exc_page_fault
+               exc_page_fault
+               do_user_addr_fault
+               handle_mm_fault
+               __handle_mm_fault
+               |          
+               |--61.51%--do_anonymous_page
+               |          |          
+               |          |--58.99%--vma_alloc_folio_noprof
+               |          |          alloc_pages_mpol
+               |          |          |          
+               |          |           --58.36%--__alloc_frozen_pages_noprof
+               |          |                     |          
+               |          |                     |--57.41%--clear_page_rep
+               |          |                     |          
+               |          |                      --0.95%--get_page_from_freelist
+               |          |                                |          
+               |          |                                 --0.63%--__rmqueue_pcplist
+               |          |          
+               |          |--1.26%--__folio_throttle_swaprate
+               |          |          |          
+               |          |           --0.63%--kthread_blkcg
+               |          |          
+               |           --0.63%--__mem_cgroup_charge
+               |          
+                --2.52%--do_fault
+                          |          
+                           --1.89%--__do_fault
+                                     filemap_fault
+                                     page_cache_ra_order
+                                     page_cache_ra_unbounded
+                                     filemap_alloc_folio_noprof
+                                     folio_alloc_noprof
+                                     alloc_pages_mpol
+                                     __alloc_frozen_pages_noprof
+                                     clear_page_rep
+
+    64.67%     0.00%  python3  [kernel.kallsyms]                     [k] exc_page_fault
+            |
+            ---exc_page_fault
+               do_user_addr_fault
+               handle_mm_fault
+               __handle_mm_fault
+               |          
+               |--61.51%--do_anonymous_page
+               |          |          
+               |          |--58.99%--vma_alloc_folio_noprof
+               |          |          alloc_pages_mpol
+               |          |          |          
+               |          |           --58.36%--__alloc_frozen_pages_noprof
+               |          |                     |          
+               |          |                     |--57.41%--clear_page_rep
+               |          |                     |          
+               |          |                      --0.95%--get_page_from_freelist
+               |          |                                |          
+               |          |                                 --0.63%--__rmqueue_pcplist
+               |          |          
+               |          |--1.26%--__folio_throttle_swaprate
+               |          |          |          
+               |          |           --0.63%--kthread_blkcg
+               |          |          
+               |           --0.63%--__mem_cgroup_charge
+               |          
+                --2.52%--do_fault
+                          |          
+                           --1.89%--__do_fault
+                                     filemap_fault
+                                     page_cache_ra_order
+                                     page_cache_ra_unbounded
+                                     filemap_alloc_folio_noprof
+                                     folio_alloc_noprof
+                                     alloc_pages_mpol
+                                     __alloc_frozen_pages_noprof
+                                     clear_page_rep
+
+    64.67%     0.00%  python3  [kernel.kallsyms]                     [k] do_user_addr_fault
+            |
+            ---do_user_addr_fault
+               handle_mm_fault
+               __handle_mm_fault
+               |          
+               |--61.51%--do_anonymous_page
+               |          |          
+               |          |--58.99%--vma_alloc_folio_noprof
+               |          |          alloc_pages_mpol
+               |          |          |          
+               |          |           --58.36%--__alloc_frozen_pages_noprof
+               |          |                     |          
+               |          |                     |--57.41%--clear_page_rep
+               |          |                     |          
+               |          |                      --0.95%--get_page_from_freelist
+               |          |                                |          
+               |          |                                 --0.63%--__rmqueue_pcplist
+               |          |          
+               |          |--1.26%--__folio_throttle_swaprate
+               |          |          |          
+               |          |           --0.63%--kthread_blkcg
+               |          |          
+               |           --0.63%--__mem_cgroup_charge
+               |          
+                --2.52%--do_fault
+                          |          
+                           --1.89%--__do_fault
+                                     filemap_fault
+                                     page_cache_ra_order
+                                     page_cache_ra_unbounded
+                                     filemap_alloc_folio_noprof
+                                     folio_alloc_noprof
+                                     alloc_pages_mpol
+                                     __alloc_frozen_pages_noprof
+                                     clear_page_rep
+
+    64.67%     0.00%  python3  [kernel.kallsyms]                     [k] handle_mm_fault
+            |
+            ---handle_mm_fault
+               __handle_mm_fault
+               |          
+               |--61.51%--do_anonymous_page
+               |          |          
+               |          |--58.99%--vma_alloc_folio_noprof
+               |          |          alloc_pages_mpol
+               |          |          |          
+               |          |           --58.36%--__alloc_frozen_pages_noprof
+               |          |                     |          
+               |          |                     |--57.41%--clear_page_rep
+               |          |                     |          
+               |          |                      --0.95%--get_page_from_freelist
+               |          |                                |          
+               |          |                                 --0.63%--__rmqueue_pcplist
+               |          |          
+               |          |--1.26%--__folio_throttle_swaprate
+               |          |          |          
+               |          |           --0.63%--kthread_blkcg
+               |          |          
+               |           --0.63%--__mem_cgroup_charge
+               |          
+                --2.52%--do_fault
+                          |          
+                           --1.89%--__do_fault
+                                     filemap_fault
+                                     page_cache_ra_order
+                                     page_cache_ra_unbounded
+                                     filemap_alloc_folio_noprof
+                                     folio_alloc_noprof
+                                     alloc_pages_mpol
+                                     __alloc_frozen_pages_noprof
+                                     clear_page_rep
+
+    64.67%     0.00%  python3  [kernel.kallsyms]                     [k] __handle_mm_fault
+            |
+            ---__handle_mm_fault
+               |          
+               |--61.51%--do_anonymous_page
+               |          |          
+               |          |--58.99%--vma_alloc_folio_noprof
+               |          |          alloc_pages_mpol
+               |          |          |          
+               |          |           --58.36%--__alloc_frozen_pages_noprof
+               |          |                     |          
+               |          |                     |--57.41%--clear_page_rep
+               |          |                     |          
+               |          |                      --0.95%--get_page_from_freelist
+               |          |                                |          
+               |          |                                 --0.63%--__rmqueue_pcplist
+               |          |          
+               |          |--1.26%--__folio_throttle_swaprate
+               |          |          |          
+               |          |           --0.63%--kthread_blkcg
+               |          |          
+               |           --0.63%--__mem_cgroup_charge
+               |          
+                --2.52%--do_fault
+                          |          
+                           --1.89%--__do_fault
+                                     filemap_fault
+                                     page_cache_ra_order
+                                     page_cache_ra_unbounded
+                                     filemap_alloc_folio_noprof
+                                     folio_alloc_noprof
+                                     alloc_pages_mpol
+                                     __alloc_frozen_pages_noprof
+                                     clear_page_rep
+
+    64.35%     0.32%  python3  [kernel.kallsyms]                     [k] alloc_pages_mpol
+            |          
+             --64.04%--alloc_pages_mpol
+                       |          
+                        --63.72%--__alloc_frozen_pages_noprof
+                                  |          
+                                  |--62.78%--clear_page_rep
+                                  |          
+                                   --0.95%--get_page_from_freelist
+                                             |          
+                                              --0.63%--__rmqueue_pcplist
+
+    63.72%     0.00%  python3  [kernel.kallsyms]                     [k] __alloc_frozen_pages_noprof
+            |
+            ---__alloc_frozen_pages_noprof
+               |          
+               |--62.78%--clear_page_rep
+               |          
+                --0.95%--get_page_from_freelist
+                          |          
+                           --0.63%--__rmqueue_pcplist
+
+    62.78%    62.78%  python3  [kernel.kallsyms]                     [k] clear_page_rep
+            |          
+            |--17.98%--PyUnicode_New
+            |          asm_exc_page_fault
+            |          exc_page_fault
+            |          do_user_addr_fault
+            |          handle_mm_fault
+            |          __handle_mm_fault
+            |          do_anonymous_page
+            |          vma_alloc_folio_noprof
+            |          alloc_pages_mpol
+            |          __alloc_frozen_pages_noprof
+            |          clear_page_rep
+            |          
+            |--7.26%--PyObject_Malloc
+            |          asm_exc_page_fault
+            |          exc_page_fault
+            |          do_user_addr_fault
+            |          handle_mm_fault
+            |          __handle_mm_fault
+            |          do_anonymous_page
+            |          vma_alloc_folio_noprof
+            |          alloc_pages_mpol
+            |          __alloc_frozen_pages_noprof
+            |          clear_page_rep
+            |          
+            |--5.68%--0x908780
+            |          |          
+            |           --5.05%--_PyObject_GC_New
+            |                     asm_exc_page_fault
+            |                     exc_page_fault
+            |                     do_user_addr_fault
+            |                     handle_mm_fault
+            |                     __handle_mm_fault
+            |                     do_anonymous_page
+            |                     vma_alloc_folio_noprof
+            |                     alloc_pages_mpol
+            |                     __alloc_frozen_pages_noprof
+            |                     clear_page_rep
+            |          
+            |--4.42%--0
+            |          |          
+            |          |--3.79%--read
+            |          |          entry_SYSCALL_64_after_hwframe
+            |          |          do_syscall_64
+            |          |          x64_sys_call
+            |          |          __x64_sys_read
+            |          |          ksys_read
+            |          |          vfs_read
+            |          |          ext4_file_read_iter
+            |          |          generic_file_read_iter
+            |          |          filemap_read
+            |          |          |          
+            |          |          |--3.15%--filemap_get_pages
+            |          |          |          |          
+            |          |          |          |--1.89%--page_cache_sync_ra
+            |          |          |          |          page_cache_ra_order
+            |          |          |          |          filemap_alloc_folio_noprof
+            |          |          |          |          folio_alloc_noprof
+            |          |          |          |          alloc_pages_mpol
+            |          |          |          |          __alloc_frozen_pages_noprof
+            |          |          |          |          clear_page_rep
+            |          |          |          |          
+            |          |          |           --1.26%--filemap_readahead.isra.0
+            |          |          |                     page_cache_async_ra
+            |          |          |                     page_cache_ra_order
+            |          |          |                     filemap_alloc_folio_noprof
+            |          |          |                     folio_alloc_noprof
+            |          |          |                     alloc_pages_mpol
+            |          |          |                     __alloc_frozen_pages_noprof
+            |          |          |                     clear_page_rep
+            |          |          |          
+            |          |           --0.63%--copy_page_to_iter
+            |          |                     rep_movs_alternative
+            |          |                     asm_exc_page_fault
+            |          |                     exc_page_fault
+            |          |                     do_user_addr_fault
+            |          |                     handle_mm_fault
+            |          |                     __handle_mm_fault
+            |          |                     do_anonymous_page
+            |          |                     vma_alloc_folio_noprof
+            |          |                     alloc_pages_mpol
+            |          |                     __alloc_frozen_pages_noprof
+            |          |                     clear_page_rep
+            |          |          
+            |           --0.63%--PyGrammar_RemoveAccelerators
+            |                     asm_exc_page_fault
+            |                     exc_page_fault
+            |                     do_user_addr_fault
+            |                     handle_mm_fault
+            |                     __handle_mm_fault
+            |                     do_anonymous_page
+            |                     vma_alloc_folio_noprof
+            |                     alloc_pages_mpol
+            |                     __alloc_frozen_pages_noprof
+            |                     clear_page_rep
+            |          
+            |--3.79%--_PyObject_GC_New
+            |          asm_exc_page_fault
+            |          exc_page_fault
+            |          do_user_addr_fault
+            |          handle_mm_fault
+            |          __handle_mm_fault
+            |          do_anonymous_page
+            |          vma_alloc_folio_noprof
+            |          alloc_pages_mpol
+            |          __alloc_frozen_pages_noprof
+            |          clear_page_rep
+            |          
+            |--1.89%--0x90bf00
+            |          |          
+            |          |--0.95%--PyList_Append
+            |          |          asm_exc_page_fault
+            |          |          exc_page_fault
+            |          |          do_user_addr_fault
+            |          |          handle_mm_fault
+            |          |          __handle_mm_fault
+            |          |          do_anonymous_page
+            |          |          vma_alloc_folio_noprof
+            |          |          alloc_pages_mpol
+            |          |          __alloc_frozen_pages_noprof
+            |          |          clear_page_rep
+            |          |          
+            |           --0.63%--PyList_Sort
+            |                     asm_exc_page_fault
+            |                     exc_page_fault
+            |                     do_user_addr_fault
+            |                     handle_mm_fault
+            |                     __handle_mm_fault
+            |                     do_anonymous_page
+            |                     vma_alloc_folio_noprof
+            |                     alloc_pages_mpol
+            |                     __alloc_frozen_pages_noprof
+            |                     clear_page_rep
+            |          
+            |--1.58%--_dl_map_object
+            |          memset
+            |          asm_exc_page_fault
+            |          exc_page_fault
+            |          do_user_addr_fault
+            |          handle_mm_fault
+            |          __handle_mm_fault
+            |          do_fault
+            |          __do_fault
+            |          filemap_fault
+            |          page_cache_ra_order
+            |          page_cache_ra_unbounded
+            |          filemap_alloc_folio_noprof
+            |          folio_alloc_noprof
+            |          alloc_pages_mpol
+            |          __alloc_frozen_pages_noprof
+            |          clear_page_rep
+            |          
+            |--1.26%--_int_malloc
+            |          asm_exc_page_fault
+            |          exc_page_fault
+            |          do_user_addr_fault
+            |          handle_mm_fault
+            |          __handle_mm_fault
+            |          do_anonymous_page
+            |          vma_alloc_folio_noprof
+            |          alloc_pages_mpol
+            |          __alloc_frozen_pages_noprof
+            |          clear_page_rep
+            |          
+            |--1.26%--PyBytes_FromStringAndSize
+            |          asm_exc_page_fault
+            |          exc_page_fault
+            |          do_user_addr_fault
+            |          handle_mm_fault
+            |          __handle_mm_fault
+            |          do_anonymous_page
+            |          vma_alloc_folio_noprof
+            |          alloc_pages_mpol
+            |          __alloc_frozen_pages_noprof
+            |          clear_page_rep
+            |          
+            |--0.95%--__memset_avx2_unaligned_erms
+            |          asm_exc_page_fault
+            |          exc_page_fault
+            |          do_user_addr_fault
+            |          handle_mm_fault
+            |          __handle_mm_fault
+            |          do_anonymous_page
+            |          vma_alloc_folio_noprof
+            |          alloc_pages_mpol
+            |          __alloc_frozen_pages_noprof
+            |          clear_page_rep
+            |          
+            |--0.95%--_PyLong_New
+            |          asm_exc_page_fault
+            |          exc_page_fault
+            |          do_user_addr_fault
+            |          handle_mm_fault
+            |          __handle_mm_fault
+            |          do_anonymous_page
+            |          vma_alloc_folio_noprof
+            |          alloc_pages_mpol
+            |          __alloc_frozen_pages_noprof
+            |          clear_page_rep
+            |          
+            |--0.95%--PyLong_FromLong
+            |          asm_exc_page_fault
+            |          exc_page_fault
+            |          do_user_addr_fault
+            |          handle_mm_fault
+            |          __handle_mm_fault
+            |          do_anonymous_page
+            |          vma_alloc_folio_noprof
+            |          alloc_pages_mpol
+            |          __alloc_frozen_pages_noprof
+            |          clear_page_rep
+            |          
+            |--0.63%--0x6b63616c42203938
+            |          PyUnicode_FromWideChar
+            |          asm_exc_page_fault
+            |          exc_page_fault
+            |          do_user_addr_fault
+            |          handle_mm_fault
+            |          __handle_mm_fault
+            |          do_anonymous_page
+            |          vma_alloc_folio_noprof
+            |          alloc_pages_mpol
+            |          __alloc_frozen_pages_noprof
+            |          clear_page_rep
+            |          
+             --0.63%--0x6574696857203938
+                       PyUnicode_FromWideChar
+                       asm_exc_page_fault
+                       exc_page_fault
+                       do_user_addr_fault
+                       handle_mm_fault
+                       __handle_mm_fault
+                       do_anonymous_page
+                       vma_alloc_folio_noprof
+                       alloc_pages_mpol
+                       __alloc_frozen_pages_noprof
+                       clear_page_rep
+
+    61.51%     0.32%  python3  [kernel.kallsyms]                     [k] do_anonymous_page
+            |          
+             --61.20%--do_anonymous_page
+                       |          
+                       |--58.99%--vma_alloc_folio_noprof
+                       |          alloc_pages_mpol
+                       |          |          
+                       |           --58.36%--__alloc_frozen_pages_noprof
+                       |                     |          
+                       |                     |--57.41%--clear_page_rep
+                       |                     |          
+                       |                      --0.95%--get_page_from_freelist
+                       |                                |          
+                       |                                 --0.63%--__rmqueue_pcplist
+                       |          
+                       |--1.26%--__folio_throttle_swaprate
+                       |          |          
+                       |           --0.63%--kthread_blkcg
+                       |          
+                        --0.63%--__mem_cgroup_charge
+
+    59.31%     0.00%  python3  [kernel.kallsyms]                     [k] vma_alloc_folio_noprof
+            |
+            ---vma_alloc_folio_noprof
+               alloc_pages_mpol
+               |          
+                --58.68%--__alloc_frozen_pages_noprof
+                          |          
+                          |--57.73%--clear_page_rep
+                          |          
+                           --0.95%--get_page_from_freelist
+                                     |          
+                                      --0.63%--__rmqueue_pcplist
+
+    19.56%     0.32%  python3  python3.8                             [.] PyUnicode_New
+            |          
+             --19.24%--PyUnicode_New
+                       asm_exc_page_fault
+                       exc_page_fault
+                       do_user_addr_fault
+                       handle_mm_fault
+                       __handle_mm_fault
+                       do_anonymous_page
+                       |          
+                        --18.61%--vma_alloc_folio_noprof
+                                  alloc_pages_mpol
+                                  |          
+                                   --18.30%--__alloc_frozen_pages_noprof
+                                             |          
+                                              --17.98%--clear_page_rep
+
+    12.62%     0.32%  python3  python3.8                             [.] PyUnicode_FromWideChar
+            |          
+             --12.30%--PyUnicode_FromWideChar
+                       asm_exc_page_fault
+                       exc_page_fault
+                       do_user_addr_fault
+                       handle_mm_fault
+                       __handle_mm_fault
+                       |          
+                        --11.99%--do_anonymous_page
+                                  vma_alloc_folio_noprof
+                                  alloc_pages_mpol
+                                  __alloc_frozen_pages_noprof
+                                  |          
+                                   --11.67%--clear_page_rep
+
+    10.41%     0.63%  python3  python3.8                             [.] _PyObject_GC_New
+            |          
+            |--9.78%--_PyObject_GC_New
+            |          asm_exc_page_fault
+            |          exc_page_fault
+            |          do_user_addr_fault
+            |          handle_mm_fault
+            |          __handle_mm_fault
+            |          do_anonymous_page
+            |          |          
+            |          |--8.83%--vma_alloc_folio_noprof
+            |          |          alloc_pages_mpol
+            |          |          __alloc_frozen_pages_noprof
+            |          |          clear_page_rep
+            |          |          
+            |           --0.63%--__folio_throttle_swaprate
+            |          
+             --0.63%--0x908780
+                       _PyObject_GC_New
+
+     8.20%     0.00%  python3  [unknown]                             [k] 0000000000000000
+            |
+            ---0
+               |          
+               |--5.05%--read
+               |          entry_SYSCALL_64_after_hwframe
+               |          do_syscall_64
+               |          x64_sys_call
+               |          __x64_sys_read
+               |          ksys_read
+               |          vfs_read
+               |          ext4_file_read_iter
+               |          generic_file_read_iter
+               |          filemap_read
+               |          |          
+               |          |--3.79%--filemap_get_pages
+               |          |          |          
+               |          |          |--2.21%--page_cache_sync_ra
+               |          |          |          page_cache_ra_order
+               |          |          |          |          
+               |          |          |           --1.89%--filemap_alloc_folio_noprof
+               |          |          |                     folio_alloc_noprof
+               |          |          |                     alloc_pages_mpol
+               |          |          |                     __alloc_frozen_pages_noprof
+               |          |          |                     clear_page_rep
+               |          |          |          
+               |          |           --1.26%--filemap_readahead.isra.0
+               |          |                     page_cache_async_ra
+               |          |                     page_cache_ra_order
+               |          |                     filemap_alloc_folio_noprof
+               |          |                     folio_alloc_noprof
+               |          |                     alloc_pages_mpol
+               |          |                     __alloc_frozen_pages_noprof
+               |          |                     clear_page_rep
+               |          |          
+               |           --1.26%--copy_page_to_iter
+               |                     rep_movs_alternative
+               |                     |          
+               |                      --0.63%--asm_exc_page_fault
+               |                                exc_page_fault
+               |                                do_user_addr_fault
+               |                                handle_mm_fault
+               |                                __handle_mm_fault
+               |                                do_anonymous_page
+               |                                vma_alloc_folio_noprof
+               |                                alloc_pages_mpol
+               |                                __alloc_frozen_pages_noprof
+               |                                clear_page_rep
+               |          
+                --0.63%--PyGrammar_RemoveAccelerators
+                          asm_exc_page_fault
+                          exc_page_fault
+                          do_user_addr_fault
+                          handle_mm_fault
+                          __handle_mm_fault
+                          do_anonymous_page
+                          vma_alloc_folio_noprof
+                          alloc_pages_mpol
+                          __alloc_frozen_pages_noprof
+                          clear_page_rep
+
+     7.89%     0.00%  python3  [kernel.kallsyms]                     [k] entry_SYSCALL_64_after_hwframe
+            |
+            ---entry_SYSCALL_64_after_hwframe
+               do_syscall_64
+               x64_sys_call
+               |          
+               |--5.05%--__x64_sys_read
+               |          ksys_read
+               |          vfs_read
+               |          ext4_file_read_iter
+               |          generic_file_read_iter
+               |          filemap_read
+               |          |          
+               |          |--3.79%--filemap_get_pages
+               |          |          |          
+               |          |          |--2.21%--page_cache_sync_ra
+               |          |          |          page_cache_ra_order
+               |          |          |          |          
+               |          |          |           --1.89%--filemap_alloc_folio_noprof
+               |          |          |                     folio_alloc_noprof
+               |          |          |                     alloc_pages_mpol
+               |          |          |                     __alloc_frozen_pages_noprof
+               |          |          |                     clear_page_rep
+               |          |          |          
+               |          |           --1.26%--filemap_readahead.isra.0
+               |          |                     page_cache_async_ra
+               |          |                     page_cache_ra_order
+               |          |                     filemap_alloc_folio_noprof
+               |          |                     folio_alloc_noprof
+               |          |                     alloc_pages_mpol
+               |          |                     __alloc_frozen_pages_noprof
+               |          |                     clear_page_rep
+               |          |          
+               |           --1.26%--copy_page_to_iter
+               |                     rep_movs_alternative
+               |                     |          
+               |                      --0.63%--asm_exc_page_fault
+               |                                exc_page_fault
+               |                                do_user_addr_fault
+               |                                handle_mm_fault
+               |                                __handle_mm_fault
+               |                                do_anonymous_page
+               |                                vma_alloc_folio_noprof
+               |                                alloc_pages_mpol
+               |                                __alloc_frozen_pages_noprof
+               |                                clear_page_rep
+               |          
+                --0.95%--__x64_sys_openat
+                          do_sys_openat2
+                          do_filp_open
+                          path_openat
+                          |          
+                           --0.63%--may_open
+
+     7.89%     0.00%  python3  [kernel.kallsyms]                     [k] do_syscall_64
+            |
+            ---do_syscall_64
+               x64_sys_call
+               |          
+               |--5.05%--__x64_sys_read
+               |          ksys_read
+               |          vfs_read
+               |          ext4_file_read_iter
+               |          generic_file_read_iter
+               |          filemap_read
+               |          |          
+               |          |--3.79%--filemap_get_pages
+               |          |          |          
+               |          |          |--2.21%--page_cache_sync_ra
+               |          |          |          page_cache_ra_order
+               |          |          |          |          
+               |          |          |           --1.89%--filemap_alloc_folio_noprof
+               |          |          |                     folio_alloc_noprof
+               |          |          |                     alloc_pages_mpol
+               |          |          |                     __alloc_frozen_pages_noprof
+               |          |          |                     clear_page_rep
+               |          |          |          
+               |          |           --1.26%--filemap_readahead.isra.0
+               |          |                     page_cache_async_ra
+               |          |                     page_cache_ra_order
+               |          |                     filemap_alloc_folio_noprof
+               |          |                     folio_alloc_noprof
+               |          |                     alloc_pages_mpol
+               |          |                     __alloc_frozen_pages_noprof
+               |          |                     clear_page_rep
+               |          |          
+               |           --1.26%--copy_page_to_iter
+               |                     rep_movs_alternative
+               |                     |          
+               |                      --0.63%--asm_exc_page_fault
+               |                                exc_page_fault
+               |                                do_user_addr_fault
+               |                                handle_mm_fault
+               |                                __handle_mm_fault
+               |                                do_anonymous_page
+               |                                vma_alloc_folio_noprof
+               |                                alloc_pages_mpol
+               |                                __alloc_frozen_pages_noprof
+               |                                clear_page_rep
+               |          
+                --0.95%--__x64_sys_openat
+                          do_sys_openat2
+                          do_filp_open
+                          path_openat
+                          |          
+                           --0.63%--may_open
+
+     7.89%     0.00%  python3  [kernel.kallsyms]                     [k] x64_sys_call
+            |
+            ---x64_sys_call
+               |          
+               |--5.05%--__x64_sys_read
+               |          ksys_read
+               |          vfs_read
+               |          ext4_file_read_iter
+               |          generic_file_read_iter
+               |          filemap_read
+               |          |          
+               |          |--3.79%--filemap_get_pages
+               |          |          |          
+               |          |          |--2.21%--page_cache_sync_ra
+               |          |          |          page_cache_ra_order
+               |          |          |          |          
+               |          |          |           --1.89%--filemap_alloc_folio_noprof
+               |          |          |                     folio_alloc_noprof
+               |          |          |                     alloc_pages_mpol
+               |          |          |                     __alloc_frozen_pages_noprof
+               |          |          |                     clear_page_rep
+               |          |          |          
+               |          |           --1.26%--filemap_readahead.isra.0
+               |          |                     page_cache_async_ra
+               |          |                     page_cache_ra_order
+               |          |                     filemap_alloc_folio_noprof
+               |          |                     folio_alloc_noprof
+               |          |                     alloc_pages_mpol
+               |          |                     __alloc_frozen_pages_noprof
+               |          |                     clear_page_rep
+               |          |          
+               |           --1.26%--copy_page_to_iter
+               |                     rep_movs_alternative
+               |                     |          
+               |                      --0.63%--asm_exc_page_fault
+               |                                exc_page_fault
+               |                                do_user_addr_fault
+               |                                handle_mm_fault
+               |                                __handle_mm_fault
+               |                                do_anonymous_page
+               |                                vma_alloc_folio_noprof
+               |                                alloc_pages_mpol
+               |                                __alloc_frozen_pages_noprof
+               |                                clear_page_rep
+               |          
+                --0.95%--__x64_sys_openat
+                          do_sys_openat2
+                          do_filp_open
+                          path_openat
+                          |          
+                           --0.63%--may_open
+
+     7.89%     0.00%  python3  [unknown]                             [.] 0x0000000000908780
+            |
+            ---0x908780
+               |          
+                --6.31%--_PyObject_GC_New
+                          |          
+                           --5.68%--asm_exc_page_fault
+                                     exc_page_fault
+                                     do_user_addr_fault
+                                     handle_mm_fault
+                                     __handle_mm_fault
+                                     do_anonymous_page
+                                     |          
+                                     |--5.05%--vma_alloc_folio_noprof
+                                     |          alloc_pages_mpol
+                                     |          __alloc_frozen_pages_noprof
+                                     |          clear_page_rep
+                                     |          
+                                      --0.63%--__folio_throttle_swaprate
+
+     7.26%     0.00%  python3  python3.8                             [.] PyObject_Malloc
+            |
+            ---PyObject_Malloc
+               asm_exc_page_fault
+               exc_page_fault
+               do_user_addr_fault
+               handle_mm_fault
+               __handle_mm_fault
+               do_anonymous_page
+               vma_alloc_folio_noprof
+               alloc_pages_mpol
+               __alloc_frozen_pages_noprof
+               clear_page_rep
+
+     7.26%     0.00%  python3  [unknown]                             [.] 0x000000000090b860
+            |
+            ---0x90b860
+               |          
+               |--3.47%--PyDict_SetItem
+               |          
+               |--0.63%--PyObject_GetAttr
+               |          
+                --0.63%--_PyObject_GetMethod
+
+     5.36%     0.00%  python3  [kernel.kallsyms]                     [k] page_cache_ra_order
+            |
+            ---page_cache_ra_order
+               |          
+               |--3.15%--filemap_alloc_folio_noprof
+               |          folio_alloc_noprof
+               |          alloc_pages_mpol
+               |          __alloc_frozen_pages_noprof
+               |          clear_page_rep
+               |          
+                --1.89%--page_cache_ra_unbounded
+                          filemap_alloc_folio_noprof
+                          folio_alloc_noprof
+                          alloc_pages_mpol
+                          __alloc_frozen_pages_noprof
+                          clear_page_rep
+
+     5.05%     0.00%  python3  libc-2.31.so                          [.] read
+            |
+            ---read
+               entry_SYSCALL_64_after_hwframe
+               do_syscall_64
+               x64_sys_call
+               __x64_sys_read
+               ksys_read
+               vfs_read
+               ext4_file_read_iter
+               generic_file_read_iter
+               filemap_read
+               |          
+               |--3.79%--filemap_get_pages
+               |          |          
+               |          |--2.21%--page_cache_sync_ra
+               |          |          page_cache_ra_order
+               |          |          |          
+               |          |           --1.89%--filemap_alloc_folio_noprof
+               |          |                     folio_alloc_noprof
+               |          |                     alloc_pages_mpol
+               |          |                     __alloc_frozen_pages_noprof
+               |          |                     clear_page_rep
+               |          |          
+               |           --1.26%--filemap_readahead.isra.0
+               |                     page_cache_async_ra
+               |                     page_cache_ra_order
+               |                     filemap_alloc_folio_noprof
+               |                     folio_alloc_noprof
+               |                     alloc_pages_mpol
+               |                     __alloc_frozen_pages_noprof
+               |                     clear_page_rep
+               |          
+                --1.26%--copy_page_to_iter
+                          rep_movs_alternative
+                          |          
+                           --0.63%--asm_exc_page_fault
+                                     exc_page_fault
+                                     do_user_addr_fault
+                                     handle_mm_fault
+                                     __handle_mm_fault
+                                     do_anonymous_page
+                                     vma_alloc_folio_noprof
+                                     alloc_pages_mpol
+                                     __alloc_frozen_pages_noprof
+                                     clear_page_rep
+
+     5.05%     0.00%  python3  [kernel.kallsyms]                     [k] __x64_sys_read
+            |
+            ---__x64_sys_read
+               ksys_read
+               vfs_read
+               ext4_file_read_iter
+               generic_file_read_iter
+               filemap_read
+               |          
+               |--3.79%--filemap_get_pages
+               |          |          
+               |          |--2.21%--page_cache_sync_ra
+               |          |          page_cache_ra_order
+               |          |          |          
+               |          |           --1.89%--filemap_alloc_folio_noprof
+               |          |                     folio_alloc_noprof
+               |          |                     alloc_pages_mpol
+               |          |                     __alloc_frozen_pages_noprof
+               |          |                     clear_page_rep
+               |          |          
+               |           --1.26%--filemap_readahead.isra.0
+               |                     page_cache_async_ra
+               |                     page_cache_ra_order
+               |                     filemap_alloc_folio_noprof
+               |                     folio_alloc_noprof
+               |                     alloc_pages_mpol
+               |                     __alloc_frozen_pages_noprof
+               |                     clear_page_rep
+               |          
+                --1.26%--copy_page_to_iter
+                          rep_movs_alternative
+                          |          
+                           --0.63%--asm_exc_page_fault
+                                     exc_page_fault
+                                     do_user_addr_fault
+                                     handle_mm_fault
+                                     __handle_mm_fault
+                                     do_anonymous_page
+                                     vma_alloc_folio_noprof
+                                     alloc_pages_mpol
+                                     __alloc_frozen_pages_noprof
+                                     clear_page_rep
+
+     5.05%     0.00%  python3  [kernel.kallsyms]                     [k] ksys_read
+            |
+            ---ksys_read
+               vfs_read
+               ext4_file_read_iter
+               generic_file_read_iter
+               filemap_read
+               |          
+               |--3.79%--filemap_get_pages
+               |          |          
+               |          |--2.21%--page_cache_sync_ra
+               |          |          page_cache_ra_order
+               |          |          |          
+               |          |           --1.89%--filemap_alloc_folio_noprof
+               |          |                     folio_alloc_noprof
+               |          |                     alloc_pages_mpol
+               |          |                     __alloc_frozen_pages_noprof
+               |          |                     clear_page_rep
+               |          |          
+               |           --1.26%--filemap_readahead.isra.0
+               |                     page_cache_async_ra
+               |                     page_cache_ra_order
+               |                     filemap_alloc_folio_noprof
+               |                     folio_alloc_noprof
+               |                     alloc_pages_mpol
+               |                     __alloc_frozen_pages_noprof
+               |                     clear_page_rep
+               |          
+                --1.26%--copy_page_to_iter
+                          rep_movs_alternative
+                          |          
+                           --0.63%--asm_exc_page_fault
+                                     exc_page_fault
+                                     do_user_addr_fault
+                                     handle_mm_fault
+                                     __handle_mm_fault
+                                     do_anonymous_page
+                                     vma_alloc_folio_noprof
+                                     alloc_pages_mpol
+                                     __alloc_frozen_pages_noprof
+                                     clear_page_rep
+
+     5.05%     0.00%  python3  [kernel.kallsyms]                     [k] vfs_read
+            |
+            ---vfs_read
+               ext4_file_read_iter
+               generic_file_read_iter
+               filemap_read
+               |          
+               |--3.79%--filemap_get_pages
+               |          |          
+               |          |--2.21%--page_cache_sync_ra
+               |          |          page_cache_ra_order
+               |          |          |          
+               |          |           --1.89%--filemap_alloc_folio_noprof
+               |          |                     folio_alloc_noprof
+               |          |                     alloc_pages_mpol
+               |          |                     __alloc_frozen_pages_noprof
+               |          |                     clear_page_rep
+               |          |          
+               |           --1.26%--filemap_readahead.isra.0
+               |                     page_cache_async_ra
+               |                     page_cache_ra_order
+               |                     filemap_alloc_folio_noprof
+               |                     folio_alloc_noprof
+               |                     alloc_pages_mpol
+               |                     __alloc_frozen_pages_noprof
+               |                     clear_page_rep
+               |          
+                --1.26%--copy_page_to_iter
+                          rep_movs_alternative
+                          |          
+                           --0.63%--asm_exc_page_fault
+                                     exc_page_fault
+                                     do_user_addr_fault
+                                     handle_mm_fault
+                                     __handle_mm_fault
+                                     do_anonymous_page
+                                     vma_alloc_folio_noprof
+                                     alloc_pages_mpol
+                                     __alloc_frozen_pages_noprof
+                                     clear_page_rep
+
+     5.05%     0.00%  python3  [kernel.kallsyms]                     [k] ext4_file_read_iter
+            |
+            ---ext4_file_read_iter
+               generic_file_read_iter
+               filemap_read
+               |          
+               |--3.79%--filemap_get_pages
+               |          |          
+               |          |--2.21%--page_cache_sync_ra
+               |          |          page_cache_ra_order
+               |          |          |          
+               |          |           --1.89%--filemap_alloc_folio_noprof
+               |          |                     folio_alloc_noprof
+               |          |                     alloc_pages_mpol
+               |          |                     __alloc_frozen_pages_noprof
+               |          |                     clear_page_rep
+               |          |          
+               |           --1.26%--filemap_readahead.isra.0
+               |                     page_cache_async_ra
+               |                     page_cache_ra_order
+               |                     filemap_alloc_folio_noprof
+               |                     folio_alloc_noprof
+               |                     alloc_pages_mpol
+               |                     __alloc_frozen_pages_noprof
+               |                     clear_page_rep
+               |          
+                --1.26%--copy_page_to_iter
+                          rep_movs_alternative
+                          |          
+                           --0.63%--asm_exc_page_fault
+                                     exc_page_fault
+                                     do_user_addr_fault
+                                     handle_mm_fault
+                                     __handle_mm_fault
+                                     do_anonymous_page
+                                     vma_alloc_folio_noprof
+                                     alloc_pages_mpol
+                                     __alloc_frozen_pages_noprof
+                                     clear_page_rep
+
+     5.05%     0.00%  python3  [kernel.kallsyms]                     [k] generic_file_read_iter
+            |
+            ---generic_file_read_iter
+               filemap_read
+               |          
+               |--3.79%--filemap_get_pages
+               |          |          
+               |          |--2.21%--page_cache_sync_ra
+               |          |          page_cache_ra_order
+               |          |          |          
+               |          |           --1.89%--filemap_alloc_folio_noprof
+               |          |                     folio_alloc_noprof
+               |          |                     alloc_pages_mpol
+               |          |                     __alloc_frozen_pages_noprof
+               |          |                     clear_page_rep
+               |          |          
+               |           --1.26%--filemap_readahead.isra.0
+               |                     page_cache_async_ra
+               |                     page_cache_ra_order
+               |                     filemap_alloc_folio_noprof
+               |                     folio_alloc_noprof
+               |                     alloc_pages_mpol
+               |                     __alloc_frozen_pages_noprof
+               |                     clear_page_rep
+               |          
+                --1.26%--copy_page_to_iter
+                          rep_movs_alternative
+                          |          
+                           --0.63%--asm_exc_page_fault
+                                     exc_page_fault
+                                     do_user_addr_fault
+                                     handle_mm_fault
+                                     __handle_mm_fault
+                                     do_anonymous_page
+                                     vma_alloc_folio_noprof
+                                     alloc_pages_mpol
+                                     __alloc_frozen_pages_noprof
+                                     clear_page_rep
+
+     5.05%     0.00%  python3  [kernel.kallsyms]                     [k] filemap_read
+            |
+            ---filemap_read
+               |          
+               |--3.79%--filemap_get_pages
+               |          |          
+               |          |--2.21%--page_cache_sync_ra
+               |          |          page_cache_ra_order
+               |          |          |          
+               |          |           --1.89%--filemap_alloc_folio_noprof
+               |          |                     folio_alloc_noprof
+               |          |                     alloc_pages_mpol
+               |          |                     __alloc_frozen_pages_noprof
+               |          |                     clear_page_rep
+               |          |          
+               |           --1.26%--filemap_readahead.isra.0
+               |                     page_cache_async_ra
+               |                     page_cache_ra_order
+               |                     filemap_alloc_folio_noprof
+               |                     folio_alloc_noprof
+               |                     alloc_pages_mpol
+               |                     __alloc_frozen_pages_noprof
+               |                     clear_page_rep
+               |          
+                --1.26%--copy_page_to_iter
+                          rep_movs_alternative
+                          |          
+                           --0.63%--asm_exc_page_fault
+                                     exc_page_fault
+                                     do_user_addr_fault
+                                     handle_mm_fault
+                                     __handle_mm_fault
+                                     do_anonymous_page
+                                     vma_alloc_folio_noprof
+                                     alloc_pages_mpol
+                                     __alloc_frozen_pages_noprof
+                                     clear_page_rep
+
+     5.05%     0.00%  python3  [kernel.kallsyms]                     [k] filemap_alloc_folio_noprof
+            |
+            ---filemap_alloc_folio_noprof
+               folio_alloc_noprof
+               alloc_pages_mpol
+               __alloc_frozen_pages_noprof
+               clear_page_rep
+
+     5.05%     0.00%  python3  [kernel.kallsyms]                     [k] folio_alloc_noprof
+            |
+            ---folio_alloc_noprof
+               alloc_pages_mpol
+               __alloc_frozen_pages_noprof
+               clear_page_rep
+
+     4.10%     0.00%  python3  [unknown]                             [k] 0x000000000090bf00
+            |
+            ---0x90bf00
+               |          
+               |--0.95%--PyList_Append
+               |          asm_exc_page_fault
+               |          exc_page_fault
+               |          do_user_addr_fault
+               |          handle_mm_fault
+               |          __handle_mm_fault
+               |          do_anonymous_page
+               |          vma_alloc_folio_noprof
+               |          alloc_pages_mpol
+               |          __alloc_frozen_pages_noprof
+               |          clear_page_rep
+               |          
+               |--0.95%--PyList_Sort
+               |          asm_exc_page_fault
+               |          exc_page_fault
+               |          do_user_addr_fault
+               |          handle_mm_fault
+               |          __handle_mm_fault
+               |          do_anonymous_page
+               |          |          
+               |           --0.63%--vma_alloc_folio_noprof
+               |                     alloc_pages_mpol
+               |                     __alloc_frozen_pages_noprof
+               |                     clear_page_rep
+               |          
+                --0.63%--PyFunction_NewWithQualName
+                          asm_exc_page_fault
+                          exc_page_fault
+                          do_user_addr_fault
+                          handle_mm_fault
+                          __handle_mm_fault
+                          do_anonymous_page
+
+     3.79%     0.00%  python3  [kernel.kallsyms]                     [k] filemap_get_pages
+            |
+            ---filemap_get_pages
+               |          
+               |--2.21%--page_cache_sync_ra
+               |          page_cache_ra_order
+               |          |          
+               |           --1.89%--filemap_alloc_folio_noprof
+               |                     folio_alloc_noprof
+               |                     alloc_pages_mpol
+               |                     __alloc_frozen_pages_noprof
+               |                     clear_page_rep
+               |          
+                --1.26%--filemap_readahead.isra.0
+                          page_cache_async_ra
+                          page_cache_ra_order
+                          filemap_alloc_folio_noprof
+                          folio_alloc_noprof
+                          alloc_pages_mpol
+                          __alloc_frozen_pages_noprof
+                          clear_page_rep
+
+     3.47%     3.47%  python3  python3.8                             [.] PyDict_SetItem
+            |
+            ---0x90b860
+               PyDict_SetItem
+
+     2.84%     2.84%  python3  python3.8                             [.] _PyEval_EvalFrameDefault
+     2.52%     2.52%  python3  python3.8                             [.] _PyLong_Format
+            |
+            ---0x66b00a10ba00019
+               _PyLong_Format
+
+     2.52%     0.00%  python3  [kernel.kallsyms]                     [k] do_fault
+            |
+            ---do_fault
+               |          
+                --1.89%--__do_fault
+                          filemap_fault
+                          page_cache_ra_order
+                          page_cache_ra_unbounded
+                          filemap_alloc_folio_noprof
+                          folio_alloc_noprof
+                          alloc_pages_mpol
+                          __alloc_frozen_pages_noprof
+                          clear_page_rep
+
+     2.52%     0.00%  python3  [unknown]                             [.] 0x066b00a10ba00019
+            |
+            ---0x66b00a10ba00019
+               _PyLong_Format
+
+     2.21%     0.00%  python3  ld-2.31.so                            [.] _dl_map_object
+            |
+            ---_dl_map_object
+               |          
+                --1.89%--memset
+                          asm_exc_page_fault
+                          exc_page_fault
+                          do_user_addr_fault
+                          handle_mm_fault
+                          __handle_mm_fault
+                          do_fault
+                          |          
+                           --1.58%--__do_fault
+                                     filemap_fault
+                                     page_cache_ra_order
+                                     page_cache_ra_unbounded
+                                     filemap_alloc_folio_noprof
+                                     folio_alloc_noprof
+                                     alloc_pages_mpol
+                                     __alloc_frozen_pages_noprof
+                                     clear_page_rep
+
+     2.21%     0.00%  python3  [kernel.kallsyms]                     [k] page_cache_sync_ra
+            |
+            ---page_cache_sync_ra
+               page_cache_ra_order
+               |          
+                --1.89%--filemap_alloc_folio_noprof
+                          folio_alloc_noprof
+                          alloc_pages_mpol
+                          __alloc_frozen_pages_noprof
+                          clear_page_rep
+
+     1.89%     0.95%  python3  python3.8                             [.] PyList_Sort
+            |          
+             --1.58%--PyList_Sort
+                       |          
+                        --0.95%--asm_exc_page_fault
+                                  exc_page_fault
+                                  do_user_addr_fault
+                                  handle_mm_fault
+                                  __handle_mm_fault
+                                  do_anonymous_page
+                                  |          
+                                   --0.63%--vma_alloc_folio_noprof
+                                             alloc_pages_mpol
+                                             __alloc_frozen_pages_noprof
+                                             clear_page_rep
+
+     1.89%     0.00%  python3  ld-2.31.so                            [.] memset
+            |
+            ---memset
+               asm_exc_page_fault
+               exc_page_fault
+               do_user_addr_fault
+               handle_mm_fault
+               __handle_mm_fault
+               do_fault
+               |          
+                --1.58%--__do_fault
+                          filemap_fault
+                          page_cache_ra_order
+                          page_cache_ra_unbounded
+                          filemap_alloc_folio_noprof
+                          folio_alloc_noprof
+                          alloc_pages_mpol
+                          __alloc_frozen_pages_noprof
+                          clear_page_rep
+
+     1.89%     0.00%  python3  [kernel.kallsyms]                     [k] __do_fault
+            |
+            ---__do_fault
+               filemap_fault
+               page_cache_ra_order
+               page_cache_ra_unbounded
+               filemap_alloc_folio_noprof
+               folio_alloc_noprof
+               alloc_pages_mpol
+               __alloc_frozen_pages_noprof
+               clear_page_rep
+
+     1.89%     0.00%  python3  [kernel.kallsyms]                     [k] filemap_fault
+            |
+            ---filemap_fault
+               page_cache_ra_order
+               page_cache_ra_unbounded
+               filemap_alloc_folio_noprof
+               folio_alloc_noprof
+               alloc_pages_mpol
+               __alloc_frozen_pages_noprof
+               clear_page_rep
+
+     1.89%     0.00%  python3  [kernel.kallsyms]                     [k] page_cache_ra_unbounded
+            |
+            ---page_cache_ra_unbounded
+               filemap_alloc_folio_noprof
+               folio_alloc_noprof
+               alloc_pages_mpol
+               __alloc_frozen_pages_noprof
+               clear_page_rep
+
+     1.58%     0.63%  python3  python3.8                             [.] _PyLong_New
+            |
+            ---_PyLong_New
+               |          
+                --0.95%--asm_exc_page_fault
+                          exc_page_fault
+                          do_user_addr_fault
+                          handle_mm_fault
+                          __handle_mm_fault
+                          do_anonymous_page
+                          vma_alloc_folio_noprof
+                          alloc_pages_mpol
+                          __alloc_frozen_pages_noprof
+                          clear_page_rep
+
+     1.58%     1.58%  python3  python3.8                             [.] _PyDict_GetItemIdWithError
+            |          
+             --1.26%--_PyDict_GetItemIdWithError
+
+     1.26%     0.00%  python3  [unknown]                             [.] 0x000000000090c0a0
+            |
+            ---0x90c0a0
+
+     1.26%     0.63%  python3  [kernel.kallsyms]                     [k] rep_movs_alternative
+            |          
+            |--0.63%--rep_movs_alternative
+            |          asm_exc_page_fault
+            |          exc_page_fault
+            |          do_user_addr_fault
+            |          handle_mm_fault
+            |          __handle_mm_fault
+            |          do_anonymous_page
+            |          vma_alloc_folio_noprof
+            |          alloc_pages_mpol
+            |          __alloc_frozen_pages_noprof
+            |          clear_page_rep
+            |          
+             --0.63%--0
+                       read
+                       entry_SYSCALL_64_after_hwframe
+                       do_syscall_64
+                       x64_sys_call
+                       __x64_sys_read
+                       ksys_read
+                       vfs_read
+                       ext4_file_read_iter
+                       generic_file_read_iter
+                       filemap_read
+                       copy_page_to_iter
+                       rep_movs_alternative
+
+     1.26%     0.00%  python3  [kernel.kallsyms]                     [k] copy_page_to_iter
+            |
+            ---copy_page_to_iter
+               rep_movs_alternative
+               |          
+                --0.63%--asm_exc_page_fault
+                          exc_page_fault
+                          do_user_addr_fault
+                          handle_mm_fault
+                          __handle_mm_fault
+                          do_anonymous_page
+                          vma_alloc_folio_noprof
+                          alloc_pages_mpol
+                          __alloc_frozen_pages_noprof
+                          clear_page_rep
+
+     1.26%     0.95%  python3  python3.8                             [.] PyOS_strtoul
+            |
+            ---PyOS_strtoul
+
+     1.26%     0.32%  python3  python3.8                             [.] PyList_Append
+            |          
+             --0.95%--PyList_Append
+                       asm_exc_page_fault
+                       exc_page_fault
+                       do_user_addr_fault
+                       handle_mm_fault
+                       __handle_mm_fault
+                       do_anonymous_page
+                       vma_alloc_folio_noprof
+                       alloc_pages_mpol
+                       __alloc_frozen_pages_noprof
+                       clear_page_rep
+
+     1.26%     0.00%  python3  libc-2.31.so                          [.] _int_malloc
+            |
+            ---_int_malloc
+               asm_exc_page_fault
+               exc_page_fault
+               do_user_addr_fault
+               handle_mm_fault
+               __handle_mm_fault
+               do_anonymous_page
+               vma_alloc_folio_noprof
+               alloc_pages_mpol
+               __alloc_frozen_pages_noprof
+               clear_page_rep
+
+     1.26%     0.00%  python3  python3.8                             [.] PyBytes_FromStringAndSize
+            |
+            ---PyBytes_FromStringAndSize
+               asm_exc_page_fault
+               exc_page_fault
+               do_user_addr_fault
+               handle_mm_fault
+               __handle_mm_fault
+               do_anonymous_page
+               vma_alloc_folio_noprof
+               alloc_pages_mpol
+               __alloc_frozen_pages_noprof
+               clear_page_rep
+
+     1.26%     0.32%  python3  [kernel.kallsyms]                     [k] __folio_throttle_swaprate
+            |          
+             --0.95%--__folio_throttle_swaprate
+                       |          
+                        --0.63%--kthread_blkcg
+
+     1.26%     0.00%  python3  [kernel.kallsyms]                     [k] filemap_readahead.isra.0
+            |
+            ---filemap_readahead.isra.0
+               page_cache_async_ra
+               page_cache_ra_order
+               filemap_alloc_folio_noprof
+               folio_alloc_noprof
+               alloc_pages_mpol
+               __alloc_frozen_pages_noprof
+               clear_page_rep
+
+     1.26%     0.00%  python3  [kernel.kallsyms]                     [k] page_cache_async_ra
+            |
+            ---page_cache_async_ra
+               page_cache_ra_order
+               filemap_alloc_folio_noprof
+               folio_alloc_noprof
+               alloc_pages_mpol
+               __alloc_frozen_pages_noprof
+               clear_page_rep
+
+     1.26%     0.00%  python3  python3.8                             [.] PyLong_FromLong
+            |
+            ---PyLong_FromLong
+               asm_exc_page_fault
+               exc_page_fault
+               do_user_addr_fault
+               handle_mm_fault
+               __handle_mm_fault
+               do_anonymous_page
+               vma_alloc_folio_noprof
+               alloc_pages_mpol
+               |          
+                --0.95%--__alloc_frozen_pages_noprof
+                          clear_page_rep
+
+     0.95%     0.95%  python3  [kernel.kallsyms]                     [k] _raw_spin_unlock_irqrestore
+     0.95%     0.32%  python3  [kernel.kallsyms]                     [k] get_page_from_freelist
+            |          
+             --0.63%--get_page_from_freelist
+                       __rmqueue_pcplist
+
+     0.95%     0.00%  python3  libc-2.31.so                          [.] __memcpy_avx_unaligned_erms
+            |
+            ---__memcpy_avx_unaligned_erms
+               asm_exc_page_fault
+               exc_page_fault
+               do_user_addr_fault
+               handle_mm_fault
+               __handle_mm_fault
+               do_anonymous_page
+               vma_alloc_folio_noprof
+               alloc_pages_mpol
+               __alloc_frozen_pages_noprof
+               clear_page_rep
+
+     0.95%     0.00%  python3  libc-2.31.so                          [.] __memset_avx2_unaligned_erms
+            |
+            ---__memset_avx2_unaligned_erms
+               asm_exc_page_fault
+               exc_page_fault
+               do_user_addr_fault
+               handle_mm_fault
+               __handle_mm_fault
+               do_anonymous_page
+               vma_alloc_folio_noprof
+               alloc_pages_mpol
+               __alloc_frozen_pages_noprof
+               clear_page_rep
+
+     0.95%     0.00%  python3  [kernel.kallsyms]                     [k] __x64_sys_openat
+            |
+            ---__x64_sys_openat
+               do_sys_openat2
+               do_filp_open
+               path_openat
+               |          
+                --0.63%--may_open
+
+     0.95%     0.00%  python3  [kernel.kallsyms]                     [k] do_sys_openat2
+            |
+            ---do_sys_openat2
+               do_filp_open
+               path_openat
+               |          
+                --0.63%--may_open
+
+     0.95%     0.00%  python3  [kernel.kallsyms]                     [k] do_filp_open
+            |
+            ---do_filp_open
+               path_openat
+               |          
+                --0.63%--may_open
+
+     0.95%     0.00%  python3  [kernel.kallsyms]                     [k] path_openat
+            |
+            ---path_openat
+               |          
+                --0.63%--may_open
+
+     0.95%     0.95%  python3  python3.8                             [.] _PyObject_GetMethod
+            |          
+             --0.63%--0x90b860
+                       _PyObject_GetMethod
+
+     0.95%     0.00%  python3  [unknown]                             [.] 0x000000000090b400
+            |
+            ---0x90b400
+
+     0.95%     0.00%  python3  [unknown]                             [.] 0x0000000000905e20
+            |
+            ---0x905e20
+
+     0.63%     0.63%  python3  [kernel.kallsyms]                     [k] xas_load
+     0.63%     0.32%  python3  [kernel.kallsyms]                     [k] __rmqueue_pcplist
+     0.63%     0.00%  python3  [unknown]                             [k] 0x6574696857203938
+            |
+            ---0x6574696857203938
+               PyUnicode_FromWideChar
+               asm_exc_page_fault
+               exc_page_fault
+               do_user_addr_fault
+               handle_mm_fault
+               __handle_mm_fault
+               do_anonymous_page
+               vma_alloc_folio_noprof
+               alloc_pages_mpol
+               __alloc_frozen_pages_noprof
+               clear_page_rep
+
+     0.63%     0.00%  python3  [unknown]                             [k] 0x6b63616c42203938
+            |
+            ---0x6b63616c42203938
+               PyUnicode_FromWideChar
+               asm_exc_page_fault
+               exc_page_fault
+               do_user_addr_fault
+               handle_mm_fault
+               __handle_mm_fault
+               do_anonymous_page
+               vma_alloc_folio_noprof
+               alloc_pages_mpol
+               __alloc_frozen_pages_noprof
+               clear_page_rep
+
+     0.63%     0.00%  python3  [unknown]                             [k] 0x2065756c42203933
+            |
+            ---0x2065756c42203933
+               PyUnicode_FromWideChar
+               asm_exc_page_fault
+               exc_page_fault
+               do_user_addr_fault
+               handle_mm_fault
+               __handle_mm_fault
+
+     0.63%     0.00%  python3  python3.8                             [.] PyFunction_NewWithQualName
+            |
+            ---PyFunction_NewWithQualName
+               asm_exc_page_fault
+               exc_page_fault
+               do_user_addr_fault
+               handle_mm_fault
+               __handle_mm_fault
+               do_anonymous_page
+
+     0.63%     0.00%  python3  python3.8                             [.] PyGrammar_RemoveAccelerators
+            |
+            ---PyGrammar_RemoveAccelerators
+               asm_exc_page_fault
+               exc_page_fault
+               do_user_addr_fault
+               handle_mm_fault
+               __handle_mm_fault
+               do_anonymous_page
+               vma_alloc_folio_noprof
+               alloc_pages_mpol
+               __alloc_frozen_pages_noprof
+               clear_page_rep
+
+     0.63%     0.63%  python3  [kernel.kallsyms]                     [k] kthread_blkcg
+     0.63%     0.63%  python3  [kernel.kallsyms]                     [k] may_open
+            |
+            ---0x336e6f687479702f
+               __open64
+               entry_SYSCALL_64_after_hwframe
+               do_syscall_64
+               x64_sys_call
+               __x64_sys_openat
+               do_sys_openat2
+               do_filp_open
+               path_openat
+               may_open
+
+     0.63%     0.32%  python3  libc-2.31.so                          [.] __strlen_avx2
+     0.63%     0.00%  python3  [unknown]                             [k] 0x336e6f687479702f
+            |
+            ---0x336e6f687479702f
+               __open64
+               entry_SYSCALL_64_after_hwframe
+               do_syscall_64
+               x64_sys_call
+               __x64_sys_openat
+               do_sys_openat2
+               do_filp_open
+               path_openat
+               may_open
+
+     0.63%     0.00%  python3  libc-2.31.so                          [.] __open64
+            |
+            ---__open64
+               entry_SYSCALL_64_after_hwframe
+               do_syscall_64
+               x64_sys_call
+               __x64_sys_openat
+               do_sys_openat2
+               do_filp_open
+               path_openat
+               may_open
+
+     0.63%     0.63%  python3  python3.8                             [.] PyDescr_NewMember
+     0.63%     0.63%  python3  python3.8                             [.] PyMethod_New
+            |
+            ---0x8fb9c0
+               PyMethod_New
+
+     0.63%     0.32%  python3  python3.8                             [.] PyLong_AsLong
+            |
+            ---PyLong_AsLong
+
+     0.63%     0.63%  python3  python3.8                             [.] PyObject_GC_Del
+     0.63%     0.63%  python3  python3.8                             [.] PyObject_GetAttr
+            |
+            ---0x90b860
+               PyObject_GetAttr
+
+     0.63%     0.63%  python3  python3.8                             [.] _PyObject_New
+     0.63%     0.32%  python3  python3.8                             [.] _PyTraceMalloc_NewReference
+     0.63%     0.00%  python3  [kernel.kallsyms]                     [k] __mem_cgroup_charge
+            |
+            ---__mem_cgroup_charge
+
+     0.63%     0.00%  python3  [unknown]                             [.] 0x00000000008fb9c0
+            |
+            ---0x8fb9c0
+               PyMethod_New
+
+     0.32%     0.32%  python3  [kernel.kallsyms]                     [k] __folio_batch_add_and_move
+     0.32%     0.00%  python3  ld-2.31.so                            [.] __munmap
+     0.32%     0.00%  python3  libc-2.31.so                          [.] getdents64
+     0.32%     0.32%  python3  [kernel.kallsyms]                     [k] in_task_stack
+     0.32%     0.00%  python3  python3.8                             [.] _PyCode_CheckLineNumber
+     0.32%     0.00%  python3  [unknown]                             [k] 0x00007c4d94de1580
+     0.32%     0.00%  python3  libc-2.31.so                          [.] __xstat64
+     0.32%     0.32%  python3  [kernel.kallsyms]                     [k] xas_start
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] __x64_sys_getdents64
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] __x64_sys_munmap
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] read_pages
+     0.32%     0.00%  python3  libc-2.31.so                          [.] _dl_catch_exception
+     0.32%     0.00%  python3  python3.8                             [.] _PyObject_GC_NewVar
+     0.32%     0.00%  python3  [unknown]                             [k] 0x3234206d65744922
+     0.32%     0.32%  python3  [kernel.kallsyms]                     [k] perf_event_alloc
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] __vm_munmap
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] blk_finish_plug
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] iterate_dir
+     0.32%     0.00%  python3  ld-2.31.so                            [.] dl_open_worker
+     0.32%     0.00%  python3  [unknown]                             [k] 0x3134206d65744922
+     0.32%     0.00%  python3  [unknown]                             [k] 0x3331206d65744922
+     0.32%     0.00%  python3  [unknown]                             [k] 0x3533206d65744922
+     0.32%     0.00%  python3  [unknown]                             [k] 0x3739206d65744922
+     0.32%     0.00%  python3  [unknown]                             [k] 0x4320646552203933
+     0.32%     0.00%  python3  [unknown]                             [k] 0x4c20646552203938
+     0.32%     0.00%  python3  [unknown]                             [k] 0x6369736162055a45
+     0.32%     0.00%  python3  [unknown]                             [k] 0x6574696857203933
+     0.32%     0.00%  python3  [unknown]                             [k] 0x6b63616c42203933
+     0.32%     0.00%  python3  [unknown]                             [k] 0x6c646c656966085a
+     0.32%     0.00%  python3  [unknown]                             [k] 0x6c74697422202c35
+     0.32%     0.00%  python3  [unknown]                             [k] 0x6d065a77745f687a
+     0.32%     0.00%  python3  [unknown]                             [k] 0x6e65657247203938
+     0.32%     0.00%  python3  [unknown]                             [k] 0x6f6f687470656378
+     0.32%     0.00%  python3  [unknown]                             [k] 0x73646e6f6365736f
+     0.32%     0.00%  python3  [unknown]                             [k] 0x74697422202c3231
+     0.32%     0.00%  python3  [unknown]                             [k] 0x74697422202c3335
+     0.32%     0.00%  python3  [unknown]                             [k] 0x74697422202c3538
+     0.32%     0.00%  python3  [unknown]                             [k] 0x74697422202c3836
+     0.32%     0.00%  python3  [unknown]                             [k] 0x74697422202c3839
+     0.32%     0.00%  python3  [unknown]                             [k] 0x78616d2065687420
+     0.32%     0.00%  python3  [unknown]                             [k] 0x7a3b657563637306
+     0.32%     0.00%  python3  [unknown]                             [k] 0xd0000a7d36343135
+     0.32%     0.00%  python3  [unknown]                             [k] 0x0000000000045a90
+     0.32%     0.00%  python3  [unknown]                             [k] 0x00000a7d34323535
+     0.32%     0.00%  python3  [unknown]                             [k] 0x00000a7d34333231
+     0.32%     0.00%  python3  [unknown]                             [k] 0x00000a7d35323431
+     0.32%     0.00%  python3  [unknown]                             [k] 0x00000a7d38313732
+     0.32%     0.00%  python3  [unknown]                             [k] 0x0a000a7d39343333
+     0.32%     0.00%  python3  [unknown]                             [k] 0x20000a7d30313638
+     0.32%     0.00%  python3  [unknown]                             [k] 0x206b63616c422039
+     0.32%     0.00%  python3  [unknown]                             [k] 0x206e656572472039
+     0.32%     0.00%  python3  [unknown]                             [k] 0x22656c7469742220
+     0.32%     0.32%  python3  [kernel.kallsyms]                     [k] do_dentry_open
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] __blk_flush_plug
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] __x64_sys_newstat
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] do_vmi_munmap
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] ext4_readdir
+     0.32%     0.00%  python3  ld-2.31.so                            [.] _dl_relocate_object
+     0.32%     0.00%  python3  libc-2.31.so                          [.] clone
+     0.32%     0.00%  python3  python3.8                             [.] PyCode_NewWithPosOnlyArgs
+     0.32%     0.00%  python3  python3.8                             [.] PyMem_Malloc
+     0.32%     0.00%  python3  python3.8                             [.] PyObject_IsTrue
+     0.32%     0.00%  python3  python3.8                             [.] PyType_GenericNew
+     0.32%     0.00%  python3  python3.8                             [.] _PyType_LookupId
+     0.32%     0.00%  python3  [unknown]                             [k] 0x00000000008fdec0
+     0.32%     0.32%  python3  [kernel.kallsyms]                     [k] __next_zones_zonelist
+     0.32%     0.32%  python3  [kernel.kallsyms]                     [k] blk_cgroup_congested
+     0.32%     0.32%  python3  [kernel.kallsyms]                     [k] charge_memcg
+     0.32%     0.32%  python3  [kernel.kallsyms]                     [k] hrtimer_cancel
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] __do_sys_newstat
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] blk_mq_flush_plug_list
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] do_vmi_align_munmap
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] ext4_htree_fill_tree
+     0.32%     0.00%  python3  ld-2.31.so                            [.] __open64_nocancel
+     0.32%     0.00%  python3  libc-2.31.so                          [.] __poll
+     0.32%     0.00%  python3  [unknown]                             [k] 0x6674740909090909
+     0.32%     0.32%  python3  [kernel.kallsyms]                     [k] finish_fault
+     0.32%     0.32%  python3  [kernel.kallsyms]                     [k] fixup_hugetlb_reservations
+     0.32%     0.32%  python3  [kernel.kallsyms]                     [k] get_mem_cgroup_from_mm
+     0.32%     0.32%  python3  libgcc_s.so.1                         [.] _Unwind_ForcedUnwind
+     0.32%     0.32%  python3  python3.8                             [.] PyFrame_BlockSetup
+     0.32%     0.32%  python3  python3.8                             [.] PyMember_GetOne
+     0.32%     0.32%  python3  python3.8                             [.] PyObject_SetAttr
+     0.32%     0.32%  python3  python3.8                             [.] PySet_Contains
+     0.32%     0.32%  python3  python3.8                             [.] PyState_FindModule
+     0.32%     0.32%  python3  python3.8                             [.] PyTuple_New
+     0.32%     0.32%  python3  python3.8                             [.] _PyIO_trap_eintr
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] blk_mq_dispatch_queue_requests
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] getname_flags
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] htree_dirblock_to_tree
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] vms_complete_munmap_vmas
+     0.32%     0.00%  python3  libc-2.31.so                          [.] mremap
+     0.32%     0.00%  python3  python3.8                             [.] _PyUnicode_FromASCII
+     0.32%     0.32%  python3  [kernel.kallsyms]                     [k] _raw_spin_unlock
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] __ext4_read_dirblock
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] blk_mq_issue_direct
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] getname_flags.part.0
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] vms_clear_ptes.part.0
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] __x64_sys_clone
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] blk_mq_request_issue_directly
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] ext4_bread
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] kmem_cache_alloc_noprof
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] tlb_finish_mmu
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] __blk_mq_issue_directly
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] __do_sys_clone
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] __kfence_alloc
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] __x64_sys_poll
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] ext4_getblk
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] free_pages
+     0.32%     0.32%  python3  [kernel.kallsyms]                     [k] handle_softirqs
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] ___free_pages
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] __x64_sys_mremap
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] bdev_getblk
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] do_sys_poll
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] do_wp_page
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] folio_add_lru_vma
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] kernel_clone
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] scsi_queue_rq
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] stack_trace_save
+     0.32%     0.00%  python3  python3.8                             [.] _PyUnicode_IsAlpha
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] __do_sys_mremap
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] __free_frozen_pages
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] arch_stack_walk
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] asm_sysvec_hyperv_callback
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] copy_process
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] find_get_block_common
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] poll_schedule_timeout.constprop.0
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] storvsc_queuecommand
+     0.32%     0.32%  python3  python3.8                             [.] PyList_SetSlice
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] __filemap_get_folio
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] __unwind_start
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] do_mremap
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] filemap_map_pages
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] free_frozen_page_commit
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] perf_event_init_task
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] schedule_hrtimeout_range
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] sysvec_hyperv_callback
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] vmbus_sendpacket_mpb_desc
+     0.32%     0.00%  python3  [unknown]                             [.] 0x6c3d8b0040c9b21d
+     0.32%     0.00%  python3  [unknown]                             [.] 0xab86f641e875ca39
+     0.32%     0.32%  python3  _json.cpython-38-x86_64-linux-gnu.so  [.] 0x000000000000ac29
+     0.32%     0.32%  python3  libc-2.31.so                          [.] __strchr_avx2
+     0.32%     0.32%  python3  python3.8                             [.] PyDict_SetDefault
+     0.32%     0.32%  python3  python3.8                             [.] PyInit__io
+     0.32%     0.32%  python3  python3.8                             [.] PyInit__socket
+     0.32%     0.32%  python3  python3.8                             [.] PyModule_GetState
+     0.32%     0.32%  python3  python3.8                             [.] PyType_Ready
+     0.32%     0.32%  python3  python3.8                             [.] PyUnicode_Format
+     0.32%     0.32%  python3  python3.8                             [.] PyUnicode_FromFormatV
+     0.32%     0.32%  python3  python3.8                             [.] PyUnicode_RPartition
+     0.32%     0.32%  python3  python3.8                             [.] _PyAST_GetDocString
+     0.32%     0.32%  python3  python3.8                             [.] _PyTime_AsSecondsDouble
+     0.32%     0.32%  python3  python3.8                             [.] _PyUnicodeWriter_WriteChar
+     0.32%     0.32%  python3  python3.8                             [.] _Py_convert_optional_to_ssize_t
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] filemap_get_entry
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] filemap_get_read_batch
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] free_pcppages_bulk
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] get_stack_info
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] hv_ringbuffer_write
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] inherit_task_group.isra.0
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] irq_exit_rcu
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] move_vma
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] next_uptodate_folio
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] schedule_hrtimeout_range_clock
+     0.32%     0.00%  python3  [kernel.kallsyms]                     [k] vfs_open
+     0.32%     0.00%  python3  [unknown]                             [.] 0x4272036b0183017c
+     0.32%     0.00%  python3  [unknown]                             [.] 0x46720a6b01740004
+     0.32%     0.00%  python3  [unknown]                             [.] 0x6168207463656a62
+     0.32%     0.00%  python3  [unknown]                             [.] 0x646c6569665f6563
+     0.32%     0.00%  python3  [unknown]                             [.] 0x6d6f63206e692000
+     0.32%     0.00%  python3  [unknown]                             [.] 0x017c046400742e72
+     0.32%     0.00%  python3  [unknown]                             [.] 0x01a00283047c017c
+     0.32%     0.00%  python3  [unknown]                             [.] 0x0a6b01740004326e
+     0.32%     0.00%  python3  [unknown]                             [.] 0x206b63616c422032
+     0.32%     0.32%  python3  libc-2.31.so                          [.] getenv
+     0.32%     0.32%  python3  libc-2.31.so                          [.] unlink_chunk.isra.0
+     0.32%     0.32%  python3  python3.8                             [.] PyType_IsSubtype
+     0.32%     0.00%  python3  _json.cpython-38-x86_64-linux-gnu.so  [.] 0x00007c4d94d66c29
+     0.32%     0.00%  python3  [unknown]                             [.] 0x00000000009118e0
+     0.32%     0.00%  python3  [unknown]                             [.] 0x00007c4d945102e0
+     0.32%     0.00%  python3  [unknown]                             [.] 0x000000000092bb80
+     0.32%     0.00%  python3  [unknown]                             [.] 0x0000000000000001
+     0.32%     0.00%  python3  [unknown]                             [.] 0x0000000000909960
+     0.32%     0.00%  python3  [unknown]                             [k] 0x0000000000037055
+     0.32%     0.00%  python3  [unknown]                             [.] 0x00007c4d9477f1c0
+     0.32%     0.00%  python3  [unknown]                             [.] 0x0000000000924a60
+     0.32%     0.00%  python3  [unknown]                             [.] 0x00007c4d92595220
+     0.32%     0.00%  python3  [unknown]                             [.] 0x6b636f6c2e736f00
+     0.32%     0.00%  python3  [unknown]                             [.] 0xa071000101a1057c
+     0.32%     0.00%  python3  [unknown]                             [.] 0x0000000a0000000b
+     0.32%     0.00%  python3  [unknown]                             [.] 0x028d1664186a007c
+     0.32%     0.00%  python3  [unknown]                             [.] 0x0664008405640464
+     0.32%     0.00%  python3  [unknown]                             [.] 0x2072076b017c0164
+
+
+#
+# (Cannot load tips.txt file, please install perf!)
+#

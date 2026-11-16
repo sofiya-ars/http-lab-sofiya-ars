@@ -1,19 +1,58 @@
 import argparse
 import json
-from http.server import BaseHTTPRequestHandler, HTTPServer
+import os
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
+from threading import Lock
 from urllib.parse import parse_qs, urlsplit
 
+CATALOG = []
+CACHE = {}
+CACHE_LOCK = Lock()
+LAST_MTIME = 0.0
 
-def search(path, query):
-    with path.open(encoding="utf-8") as source:
-        records = [json.loads(line) for line in source]
+
+def load_catalog(path: Path) -> None:
+    global CATALOG, LAST_MTIME
+    try:
+        with path.open(encoding="utf-8") as source:
+            CATALOG = [json.loads(line) for line in source]
+        LAST_MTIME = os.path.getmtime(path)
+    except (json.JSONDecodeError, OSError, ValueError):
+        CATALOG = []
+        LAST_MTIME = -1.0
+
+
+def search(path: Path, query: str) -> dict:
+    try:
+        current_mtime = os.path.getmtime(path)
+    except OSError:
+        raise ValueError("catalog file is missing") from None
+
+    if current_mtime != LAST_MTIME:
+        load_catalog(path)
+        if not CATALOG:
+            raise ValueError("cannot read catalog")
+        with CACHE_LOCK:
+            CACHE.clear()
+
+    with CACHE_LOCK:
+        if query in CACHE:
+            return CACHE[query]
+
+    query_lower = query.lower()
     matches = []
-    for record in records:
-        if query.lower() in record["title"].lower():
+    for record in CATALOG:
+        if query_lower in record["title"].lower():
             matches.append(record)
+    
     matches.sort(key=lambda record: (-record["score"], record["id"]))
-    return {"total": len(matches), "items": matches[:10]}
+    result = {"total": len(matches), "items": matches[:10]}
+    
+    with CACHE_LOCK:
+        CACHE[query] = result
+        
+    return result
 
 
 class Handler(BaseHTTPRequestHandler):
@@ -41,7 +80,7 @@ class Handler(BaseHTTPRequestHandler):
             return
         try:
             result = search(self.server.data_path, queries[0])
-        except (OSError, ValueError, KeyError, TypeError):
+        except (ValueError, OSError, KeyError, TypeError):
             self.reply(500, {"error": "cannot read catalog"})
             return
         self.reply(200, result)
@@ -55,7 +94,10 @@ def main():
     args = parser.parse_args()
     if not args.data.is_file():
         parser.error(f"catalog does not exist: {args.data}")
-    with HTTPServer((args.host, args.port), Handler) as server:
+
+    load_catalog(args.data)
+
+    with ThreadingHTTPServer((args.host, args.port), Handler) as server:
         server.data_path = args.data
         print(f"listening on http://{args.host}:{server.server_port}", flush=True)
         try:
